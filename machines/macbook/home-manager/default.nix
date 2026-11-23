@@ -8,6 +8,7 @@ in
     ../../../home-manager-config/common
     ../../../home-manager-config/darwin
     ./unison.nix
+    ./jira-and-pr-syncer.nix
   ];
 
   programs.emacs.extraPackages = epkgs: [
