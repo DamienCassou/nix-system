@@ -49,8 +49,17 @@ in
       ];
     }
     {
-      name = "DevEx (Jira)";
-      url = "https://wk-dxg.atlassian.net/browse/FIN-4635";
+      name = "DevEx";
+      bookmarks = [
+        {
+          name = "DevEx (Jira)";
+          url = "https://wk-dxg.atlassian.net/browse/FIN-4635";
+        }
+        {
+          name = "Confluence";
+          url = "https://wk-dxg.atlassian.net/wiki/spaces/~Damien.Cassou/pages/685523569/DevEx";
+        }
+      ];
     }
     {
       name = "mergeable";
