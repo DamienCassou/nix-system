@@ -43,6 +43,7 @@
       vscode-js-debug
       xz
       yarn
+      yq-go
     ]
     ++ (with pkgs-unstable; [
       actionlint # to validate github workflow files
