@@ -36,13 +36,7 @@
       "rectangle"
       "signal"
       "slack"
-      {
-        # Force taking regular breaks
-        name = "hovancik/stretchly/stretchly";
-        args = {
-          "no_quarantine" = true;
-        };
-      }
+      "hovancik/stretchly/stretchly" # Force taking regular breaks
       "ungoogled-chromium"
       "visual-studio-code"
     ];
