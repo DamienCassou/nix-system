@@ -104,7 +104,7 @@
       # The error message I get is:
       # > Value: gpg: public key decryption failed: No such file or directory
       # > gpg: decryption failed: No such file or directory
-      FINSIT_GITHUB = builtins.readFile ../../../secrets/FINSIT_GITHUB;
+      MY_GITHUB = builtins.readFile ../../../secrets/MY_GITHUB;
       WK_GITHUB = builtins.readFile ../../../secrets/WK_GITHUB;
       ARTIFACTORY_USERNAME = "damien.cassou";
       ARTIFACTORY_TOKEN = builtins.readFile ../../../secrets/ARTIFACTORY_TOKEN;

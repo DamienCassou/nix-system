@@ -15,7 +15,7 @@
     };
     keepOldNixPath = false;
     settings = {
-      access-tokens = "github.com=${config.home.sessionVariables.FINSIT_GITHUB}";
+      access-tokens = "github.com=${config.home.sessionVariables.MY_GITHUB}";
       experimental-features = [
         "flakes"
         "nix-command"
