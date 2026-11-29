@@ -45,5 +45,13 @@ in
     pimsync = super.pimsync.overrideAttrs (_: {
       doCheck = false;
     });
+    # Workaround for https://github.com/NixOS/nixpkgs/issues/584390
+    dotnetCorePackages = super.dotnetCorePackages.overrideScope (
+      f: p: {
+        sdk_8_0 = p.sdk_8_0-bin;
+        runtime_8_0 = p.runtime_8_0-bin;
+        runtime_9_0 = p.runtime_9_0-bin;
+      }
+    );
   })
 ]
