@@ -107,6 +107,7 @@
       MY_GITHUB = builtins.readFile ../../../secrets/MY_GITHUB;
       WK_GITHUB = builtins.readFile ../../../secrets/WK_GITHUB;
       ARTIFACTORY_USERNAME = "damien.cassou";
+      ARTIFACTORY_USER = "damien.cassou";
       ARTIFACTORY_TOKEN = builtins.readFile ../../../secrets/ARTIFACTORY_TOKEN;
       WK_GROUP_NPM_TOKEN = builtins.readFile ../../../secrets/ARTIFACTORY_TOKEN;
     };
