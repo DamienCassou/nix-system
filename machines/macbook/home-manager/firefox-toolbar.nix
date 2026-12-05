@@ -52,7 +52,7 @@ in
       name = "DevEx";
       bookmarks = [
         {
-          name = "DevEx (Jira)";
+          name = "Jira";
           url = "https://wk-dxg.atlassian.net/browse/FIN-4635";
         }
         {
